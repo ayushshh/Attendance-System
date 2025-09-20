@@ -1,3 +1,56 @@
-.env
+# Node modules
+node_modules/
 
-node_modules
+# Build output
+dist/
+build/
+
+# Vite cache
+.vite/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# IDE settings
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+
+# OS-specific
+.DS_Store
+Thumbs.db
+
+# Dependency lockfiles (optional, depending on your workflow)
+# Uncomment if you don't want to track lockfiles
+# package-lock.json
+# yarn.lock
+# pnpm-lock.yaml
+
+# Coverage reports
+coverage/
+
+# Optional: Storybook build
+storybook-static/
+
+# Optional: Next.js
+.next/
+
+# Optional: SvelteKit
+.svelte-kit/
+
+# Optional: Tailwind JIT cache
+.tailwind/
+
+# Optional: Parcel cache
+.cache/
+
+# Optional: TypeScript build artifacts
+*.tsbuildinfo
